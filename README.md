@@ -9,5 +9,5 @@
  React, Node, Mongo, Express, next, nest, typescript, Redis...</p>
 
 
-🚀 Portfolio: https://r4j-portfolio.netlify.app
+🚀 Portfolio: https://rajportfolio.in
 
